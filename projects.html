@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Mahmoud — Projects</title>
+    <meta name="description" content="Interactive projects built in the MAHVERSE.">
+    <meta property="og:title" content="MAHVERSE — Projects">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/extra.css">
+</head>
+
+<body>
+    <header class="nav-wrap">
+        <nav class="navbar container"><a class="brand" href="index.html">MAH<span>VERSE</span></a>
+            <div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a
+                    href="skills.html">Skills</a><a class="active" href="projects.html">Projects</a><a
+                    href="journey.html">Journey</a><a href="contact.html">Contact</a></div>
+            <div class="nav-actions"><button class="icon-btn" data-theme-toggle aria-label="Toggle theme"><i
+                        class="bi bi-moon-stars"></i></button><button class="icon-btn menu-btn" aria-label="Menu"><i
+                        class="bi bi-list"></i></button></div>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="page-hero"><span class="eyebrow">Selected experiments</span>
+            <h1>Things I’ve <span class="accent">Built</span></h1>
+            <p>Ideas turned into interactive experiences.</p>
+        </section>
+        <section class="section">
+            <div class="featured card" data-featured></div>
+        </section>
+        <section class="section">
+            <div class="section-head">
+                <div><span class="eyebrow">Full collection</span>
+                    <h2>Browse the universe</h2>
+                </div>
+                <p class="muted">Click a project for its editable detail panel.</p>
+            </div>
+            <div class="filters"><button class="filter active" data-filter="All">All</button><button class="filter"
+                    data-filter="Web">Web</button><button class="filter" data-filter="Games">Games</button><button
+                    class="filter" data-filter="JavaScript">JavaScript</button><button class="filter"
+                    data-filter="Python">Python</button></div>
+            <div class="grid grid-3" data-project-list></div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div><a class="brand" href="index.html">MAH<span>VERSE</span></a>
+                <p class="muted">Built with curiosity & code.</p>
+            </div>
+            <div>
+                <h3>Navigation</h3><a href="about.html">About</a><a href="skills.html">Skills</a><a
+                    href="projects.html">Projects</a><a href="journey.html">Journey</a>
+            </div>
+            <div>
+                <h3>Social</h3><a href="https://github.com/kajo8390-cloud" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/mahmoud-hatem-a37986337/" target="_blank" rel="noopener">LinkedIn</a><a href="https://discord.com/users/1237058171043053782" target="_blank" rel="noopener">Discord</a><a href="mailto:kajo8390@gmail.com">Email</a>
+            </div>
+        </div>
+        <div class="container copyright">© 2026 Mahmoud. All rights reserved.</div>
+    </footer><button class="back-top"><i class="bi bi-arrow-up"></i></button>
+    <dialog id="projectModal">
+        <div class="modal-body"><button class="modal-close" onclick="this.closest('dialog').close()">×</button></div>
+    </dialog>
+    <script src="js/main.js"></script>
+    <script src="js/theme.js"></script>
+    <script src="js/projects.js"></script>
+</body>
+
+</html>
